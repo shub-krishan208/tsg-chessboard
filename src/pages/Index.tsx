@@ -24,8 +24,8 @@ const Index = () => {
           <ChessBoard />
         </main>
 
-        {/* Right Panel - hidden on mobile and tablet */}
-        <div className="hidden xl:block">
+        {/* Right Panel - hidden on mobile */}
+        <div className="hidden lg:block">
           <RightPanel />
         </div>
       </div>
